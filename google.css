@@ -1,0 +1,257 @@
+/* --- Global Reset and Basic Styling --- */
+:root {
+    --google-blue: #4285F4;
+    --google-green: #34A853;
+    --google-yellow: #FBBC05;
+    --google-red: #EA4335;
+    --text-color: #3c4043;
+    --link-color: #70757a;
+    --button-bg: #f8f9fa;
+    --border-color: #dfe1e5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Similar to Google's primary font, Roboto */
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes the footer to the bottom */
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 13px;
+    padding: 5px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Header Styling (Top Right) --- */
+header {
+    padding: 15px 25px;
+    display: flex;
+    justify-content: flex-end; /* Push content to the right */
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.app-icon-placeholder {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    /* Mock icon styling */
+    background: var(--button-bg);
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.app-icon-placeholder:hover {
+    background-color: #e8eaed;
+}
+
+.signin-button {
+    background-color: var(--google-blue);
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 8px;
+    transition: background-color 0.2s;
+}
+
+.signin-button:hover {
+    background-color: #3b7ae8;
+}
+
+/* --- Main Content Styling (Center) --- */
+main {
+    flex-grow: 1; /* Allows main content to take up central space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 200px; /* Adjust vertical centering */
+}
+
+.center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Logo Styling (Imitating Google's colors) */
+.logo-placeholder {
+    font-size: 80px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    font-family: 'Product Sans', sans-serif; /* Use a generic font if Product Sans is unavailable */
+}
+
+.logo-placeholder span {
+    font-weight: normal;
+}
+
+.logo-placeholder .l1 { color: var(--google-blue); }
+.logo-placeholder .l2 { color: var(--google-red); }
+.logo-placeholder .l3 { color: var(--google-yellow); }
+.logo-placeholder .l4 { color: var(--google-blue); }
+.logo-placeholder .l5 { color: var(--google-green); }
+
+
+/* Search Bar Styling */
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    max-width: 584px;
+    height: 44px;
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    box-shadow: none;
+    padding: 0 15px;
+    transition: box-shadow 0.3s;
+}
+
+.search-container:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.search-input {
+    flex-grow: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.search-icon, .mic-icon {
+    color: var(--link-color);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* Buttons Styling */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.search-button {
+    background-color: var(--button-bg);
+    border: 1px solid var(--button-bg);
+    color: var(--text-color);
+    font-size: 14px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-button:hover {
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    background-color: #f7f7f7;
+    border: 1px solid #dadce0;
+}
+
+.language-text {
+    margin-top: 30px;
+    font-size: 13px;
+    color: var(--link-color);
+}
+
+.language-text a {
+    color: var(--google-blue);
+    margin: 0 2px;
+}
+
+/* --- Footer Styling (Bottom) --- */
+footer {
+    background-color: var(--dark-bg, #f2f2f2);
+    border-top: 1px solid #dadce0;
+    padding: 0;
+    width: 100%;
+}
+
+.footer-container {
+    color: var(--link-color);
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+
+.country-name {
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.links-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    flex-wrap: wrap; /* Important for responsiveness */
+}
+
+.left-links, .right-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.left-links a, .right-links a {
+    color: var(--link-color);
+    padding: 0;
+    margin-right: 20px;
+}
+
+/* --- Media Query for Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    
+    .logo-placeholder {
+        font-size: 60px;
+    }
+
+    .search-container {
+        width: 95%; /* Make search bar wider on small screens */
+    }
+
+    .buttons {
+        flex-direction: column; /* Stack buttons vertically */
+        gap: 10px;
+        width: 80%;
+        max-width: 200px;
+    }
+
+    .links-row {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+    }
+
+    .left-links, .right-links {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+        gap: 10px;
+    }
+}
